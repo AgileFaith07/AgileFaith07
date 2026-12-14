@@ -8,19 +8,38 @@ I also practice data structures and algorithms on LeetCode with Python, and look
 
 ### Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=py,c,java,linux,git&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,c,java,sklearn,linux,git,vscode&theme=dark" alt="Tech Stack" />
 </p>
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Core Concepts
 ![Software Engineering](https://img.shields.io/badge/Software_Engineering-21262D?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-21262D?style=flat-square)
 ![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-21262D?style=flat-square)
+![Probabilistic Algorithms](https://img.shields.io/badge/Probabilistic_Algorithms-21262D?style=flat-square)
 ![OOP](https://img.shields.io/badge/OOP-21262D?style=flat-square)
 ![Design Patterns](https://img.shields.io/badge/Design_Patterns-21262D?style=flat-square)
 ![System Design](https://img.shields.io/badge/System_Design-21262D?style=flat-square)
+![System Programming](https://img.shields.io/badge/System_Programming-21262D?style=flat-square)
 ![Databases](https://img.shields.io/badge/Databases-21262D?style=flat-square)
 ![Operating Systems](https://img.shields.io/badge/Operating_Systems-21262D?style=flat-square)
 ![Computer Networks](https://img.shields.io/badge/Computer_Networks-21262D?style=flat-square)
+
+---
+
+### Featured Projects
+
+| Project | Description | Focus |
+| :--- | :--- | :--- |
+| [**svm-safety-module**](https://github.com/AgileFaith07/svm-safety-module) | Autonomous vehicle navigation safety module using Support Vector Machines (SVM). | `ML` `Python` |
+| [**Softmax-Server-Simulation**](https://github.com/AgileFaith07/Softmax-Server-Simulation) | Load balancer simulation using Softmax Action Selection to minimize latency in noisy, non-stationary environments. | `RL / Bandit` `System Design` |
+| [**Cardinality-Estimation-Hll-Project**](https://github.com/AgileFaith07/Cardinality-Estimation-Hll-Project) | From-scratch Python implementation of HyperLogLog for distinct element estimation in large datasets. | `Big Data` `Algorithms` |
+| [**Monte-Carlo-Algorithm-Analysis**](https://github.com/AgileFaith07/Monte-Carlo-Algorithm-Analysis) | Probabilistic search implementation and error-rate analysis using the Monte Carlo algorithm. | `Probabilistic` `Python` |
+| [**Turkish-Text-Analysis-Tool**](https://github.com/AgileFaith07/Turkish-Text-Analysis-Tool) | Text analysis tool implementing Ateşman Readability Index, N-Gram statistics, and word frequency analysis. | `NLP` `Java` |
 
 ---
 
