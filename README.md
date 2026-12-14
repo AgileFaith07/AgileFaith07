@@ -118,4 +118,5 @@ I also practice data structures and algorithms on LeetCode with Python, and focu
 
 [![Medium](https://img.shields.io/badge/Medium-24292F?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@eneskarakup)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/AgileFaith/)
+[![NeetCode](https://img.shields.io/badge/NeetCode-24292F?style=for-the-badge)](https://neetcode.io/user/SereneBroly98)
 [![X](https://img.shields.io/badge/X-24292F?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AgileFaith07)
