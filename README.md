@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&width=560&lines=Hi%2C+I'm+AgileFaith07;Software+Engineering+%C2%B7+AI+%26+ML;Python+%C2%B7+DSA+%C2%B7+System+Design)](https://github.com/AgileFaith07)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&width=560&lines=Hi%2C+I'm+Agile+Faith;Software+Engineering+%C2%B7+AI+%26+ML;Python+%C2%B7+DSA+%C2%B7+System+Design)](https://github.com/AgileFaith07)
 
 I'm a Software Engineering student who mostly works with Python. My main interest is AI and machine learning—I'm working on improving in this field and getting ready to share more content around it soon.
 
