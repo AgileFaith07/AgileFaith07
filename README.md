@@ -11,6 +11,15 @@ I also practice data structures and algorithms on LeetCode with Python, and look
   <img src="https://skillicons.dev/icons?i=py,c,java,linux,git&theme=dark" alt="Tech Stack" />
 </p>
 
+### Core Concepts
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-21262D?style=flat-square)
+![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-21262D?style=flat-square)
+![OOP](https://img.shields.io/badge/OOP-21262D?style=flat-square)
+![System Design](https://img.shields.io/badge/System_Design-21262D?style=flat-square)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-21262D?style=flat-square)
+
+---
+
 ### Stats
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=AgileFaith07&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
@@ -18,7 +27,7 @@ I also practice data structures and algorithms on LeetCode with Python, and look
 </p>
 
 <p>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AgileFaith07&theme=github-compact&hide_border=true" alt="Activity Graph" />
+  <img src="https://leetcard.jacoblin.cool/AgileFaith?theme=dark" alt="LeetCode Stats" />
 </p>
 
 ---
