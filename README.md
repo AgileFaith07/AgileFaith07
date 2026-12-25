@@ -19,6 +19,7 @@ I also practice data structures and algorithms on LeetCode with Python, and focu
 ![NumPy](https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF)
 ![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=E70488)
 ![Jupyter](https://img.shields.io/badge/Jupyter-161B22?style=for-the-badge&logo=jupyter&logoColor=F37626)
+![Colab](https://img.shields.io/badge/Colab-161B22?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
 ![Claude](https://img.shields.io/badge/Claude-161B22?style=for-the-badge&logo=claude&logoColor=D97757)
 ![Antigravity](https://img.shields.io/badge/Antigravity-161B22?style=for-the-badge&logo=googlegemini&logoColor=4285F4)
 
